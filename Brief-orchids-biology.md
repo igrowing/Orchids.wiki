@@ -16,13 +16,13 @@ In each period of cycle/year orchids require different/special conditions for op
 Too easy and too hard :)
 
 ## Stems
-Sympodials have a buls as a stem. Leaves are growing on top of the bulbs. Bulbs are absorbing water and nutritients similar to cactuses. Typical representatives of sympodials are Cattleya, Oncidium, Cymbidium and Dendrobium.
-Monopodials have often short and dense stem. Typical representatives of monopodials are Phalaenopsis, Vanda, Angraecum, etc.
+* Sympodials have a buls as a stem. Leaves are growing on top of the bulbs. Bulbs are absorbing water and nutritients similar to cactuses. Typical representatives of sympodials are Cattleya, Oncidium, Cymbidium and Dendrobium.
+* Monopodials have often short and dense stem. Typical representatives of monopodials are Phalaenopsis, Vanda, Angraecum, etc.
 
 ## Leaves
 
 ## Rhizome
-Rhizome is a tiny part between stem and roots. Rhizome is responsible for growth of new roots and new stems. Therefore, Rhizome is the most critical part of the orchids. Low location of Rhizome makes an advantage by distance from outer damage. On other hand, the location has major disadvantage by high risk of overwatering and rot.
+Rhizome is a tiny part in sympodials between stem and roots. Rhizome is responsible for growth of new roots and new stems. Therefore, Rhizome is the most critical part of the orchids. Low location of Rhizome makes an advantage by distance from outer damage. On other hand, the location has major disadvantage by high risk of overwatering and rot.
 
 ## Roots
 Orchid roots differ from regular plants. Since orchids are epiphytes, roots are exposed to air. Therefore roots are covered with velamen: a special sponge material. Velamen absorbs water and keeps root in optimal watering conditions. Velamen is like a diode: it has single directional water conduction - from outside towards root. That means overwatering causes root rot.
