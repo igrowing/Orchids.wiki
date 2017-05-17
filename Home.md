@@ -26,3 +26,4 @@ Mainly, the OrchidCare works as:
 
 # Algorithm review for dummies
 
+# Technical specifications
