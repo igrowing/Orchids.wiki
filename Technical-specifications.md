@@ -25,5 +25,5 @@
 * Atmospheric pressure
 
 # Environmental spec
-* Works in -15*C to +45*C temperature range (water must be shut off and drained in temperatures <+1*C to avoid damage)
+* Works in -15°C to +45°C temperature range (water must be shut off and drained in temperatures <+1°C to avoid damage)
 * Rainproof/snowproof design
