@@ -27,5 +27,7 @@ Mainly, the OrchidCare works as:
 # Algorithm review for dummies
 [Show me](https://github.com/igrowing/Orchids/wiki/Algorithm)
 
+# Brief orchids biology
+
 # Technical specifications
 [Show me](https://github.com/igrowing/Orchids/wiki/Technical-specifications)
