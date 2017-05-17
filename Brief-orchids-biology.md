@@ -3,6 +3,7 @@ There are 3 periods/seasons for orchid in a year:
 * Vegetation
 * Blossom
 * Rest
+
 In each period of cycle/year orchids require different/special conditions for optimal/balanced life and growth.
 
 # Classification
@@ -20,6 +21,12 @@ Too easy and too hard :)
 * Monopodials have often short and dense stem. Typical representatives of monopodials are Phalaenopsis, Vanda, Angraecum, etc.
 
 ## Leaves
+* Sympodials have large spectrum of leave types.
+* Monopodials have thick leaves. They perform mainly the same function as bulb in sympodials.
+
+What's common for leaves of all orchids:
+
+They use photosynthesis for generating organic material from non-organic. As well, leaves crete osmotic pressure by water evaporation. Water evaporation is used for plant temperature control too. All this comes along with regular plants physiology.
 
 ## Rhizome
 Rhizome is a tiny part in sympodials between stem and roots. Rhizome is responsible for growth of new roots and new stems. Therefore, Rhizome is the most critical part of the orchids. Low location of Rhizome makes an advantage by distance from outer damage. On other hand, the location has major disadvantage by high risk of overwatering and rot.
