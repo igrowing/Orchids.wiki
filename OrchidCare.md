@@ -1,6 +1,5 @@
-Welcome to the OrchidCare wiki!
 # Concept
-The idea of automated Orchid farm (the OrchidCare) follows "the best growing conditions" principle.
+The idea of the OrchidCare (automated Orchid farm) follows "the best growing conditions" principle.
 No doubts, everyone knows what's "the best growing conditions". And the most likely this is not what orchids need.
 We have built an algorithm based on years-long orchid growth study.
 
@@ -23,7 +22,7 @@ Mainly, the OrchidCare works as:
 * Network independent, automatic network connection recovery.
 
 # Screenshots
-
+Panem et circenses
 
 # Algorithm review for dummies
 [Show me](https://github.com/igrowing/Orchids/wiki/Algorithm)
