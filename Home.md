@@ -22,15 +22,7 @@ Mainly, the OrchidCare works as:
 * Network independent, automatic network connection recovery.
 
 # Screenshots
-Panem et circenses
-
-On contrary of low-level designed algorithm, the User Interface is not a topic to be proud of. Any help/assistance with UI improvement is welcomed.
-
-<img src='http://revolushen.com/pub/projects/Orchids/sens_def.png' width='250'
-![Sensors page default](http://revolushen.com/pub/projects/Orchids/sens_def.png){:width='250px'}
-![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sens_open.png =250x)
-![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sysinfo.png =250x)
-
+[Panem et circenses](https://github.com/igrowing/Orchids/wiki/Screenshots)
 
 # Algorithm review for dummies
 [Show me](https://github.com/igrowing/Orchids/wiki/Algorithm)
