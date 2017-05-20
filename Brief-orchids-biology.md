@@ -12,6 +12,9 @@ In each period of cycle/year orchids require different/special conditions for op
 1. Sympodials - a new vegetation is created on side of a stem.
 2. Monopodials - a new vegetation grows on the top of the plant.
 
+From [https://myfirstorchid.wordpress.com/2016/08/12/monopodial-and-sympodial-orchids/](MyFirstOrchid)
+![Visual comparison of sympodial versus monopodial](https://myfirstorchid.files.wordpress.com/2012/09/wpid-photo-sep-27-2012-1018-am.jpg)
+
 # Anatomy
 ## Flowers
 Too easy and too hard :)
