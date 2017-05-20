@@ -26,9 +26,9 @@ Panem et circenses
 
 On contrary of low-level designed algorithm, the User Interface is not a topic to be proud of. Any help/assistance with UI improvement is welcomed.
 
-![Sensors page default](http://revolushen.com/pub/projects/Orchids/sens_def.png)
-![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sens_open.png)
-![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sysinfo.png)
+![Sensors page default](http://revolushen.com/pub/projects/Orchids/sens_def.png =250x)
+![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sens_open.png =250x)
+![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sysinfo.png =250x)
 
 
 # Algorithm review for dummies
