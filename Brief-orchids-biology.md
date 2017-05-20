@@ -18,6 +18,7 @@ From [MyFirstOrchid](https://myfirstorchid.wordpress.com/2016/08/12/monopodial-a
 # Anatomy
 ## Flowers
 [Too easy and too hard :)](http://www.orchidplantcare.info/characteristics-of-the-orchid-flower/)
+
 ![Image From HellaWella](http://www.hellawella.com/sites/hellawella.com/files/images/green/Green_OphrysApiferaOrchid_HansHillewaert.jpg)
 
 ## Stems
