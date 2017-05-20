@@ -38,3 +38,11 @@ Rhizome is a tiny part in sympodial between stem and roots. Rhizome is responsib
 
 ## Roots
 Orchid roots differ from regular plants. Since orchids are epiphytes, roots are exposed to air. Therefore roots are covered with velamen: a special sponge material. Velamen absorbs water and keeps root in optimal watering conditions. Velamen is like a diode: it has single directional water conduction - from outside towards root. That means overwatering causes root rot.
+
+# Physiology
+3 types of plants metabolism is described [here](http://www.trunity.net/lifeonthisrocksample/view/article/534eafa10cf226e0bdbfc918/) pretty well.
+
+Important understanding is: Orchids are not regular plants. Even "regular" plants have C3 and C4 photosynthetic processes. Orchids use CAM (Crassulaceae acid metabolism). The chart from the site above gives clear illustration of differences.
+![3 types of photosynthesis](http://static.trunity.net/images/301813/490x355/scale/3.5.15.jpg)
+
+Therefore, orchids are considered "succulents", e.g. cactuses. So they require a treatment like cactuses. And they grow slowly like cactuses.
