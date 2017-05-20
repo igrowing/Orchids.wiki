@@ -24,6 +24,13 @@ Mainly, the OrchidCare works as:
 # Screenshots
 Panem et circenses
 
+On contrary of low-level designed algorithm, the User Interface is not a topic to be proud of. Any help/assistance with UI improvement is welcomed.
+
+![Sensors page default](http://revolushen.com/pub/projects/Orchids/sens_def.png)
+![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sens_open.png)
+![Sensors page expanded](http://revolushen.com/pub/projects/Orchids/sysinfo.png)
+
+
 # Algorithm review for dummies
 [Show me](https://github.com/igrowing/Orchids/wiki/Algorithm)
 
