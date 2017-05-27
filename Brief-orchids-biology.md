@@ -7,7 +7,7 @@ There are 3 periods/seasons for orchid in a year:
 In each period of cycle/year orchids require different/special conditions for optimal/balanced life and growth.
 
 # Classification
-* Orchids are mainly epiphytes: plants which are growing on top of other plants of objects. However, orchids are not parasites: they don't use other plants for nutrition.
+* Orchids are mainly epiphytes: plants which are growing on top of other plants or objects. However, orchids are not parasites: they don't use other plants for nutrition.
 * There are 2 types of growth for orchids:
 1. Sympodials - a new vegetation is created on side of a stem.
 2. Monopodials - a new vegetation grows on the top of the plant.
