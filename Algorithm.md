@@ -1,7 +1,7 @@
 # User representation
 ![User-observed states](http://revolushen.com/pub/projects/Orchids/states.jpg)
 All possible situations are presented to used in a table above.
-OrchidCare diagnoses the state periodically and marks detected state with tick [Screenshot](https://github.com/igrowing/Orchids/wiki/Screenshots) 
+OrchidCare diagnoses the state periodically and marks detected state with tick. [Screenshot](https://github.com/igrowing/Orchids/wiki/Screenshots) 
 
 
 # Main logic
