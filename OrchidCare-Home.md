@@ -14,12 +14,18 @@ Mainly, the OrchidCare works as:
 * Manual activation or deactivation of actuators.
 * Actuator control with timer.
 * Water leakage detection and alerts.
+* "No water" detection and alert.
 * Logging/viewing of environmental data.
 * Logging/viewing of actions.
 * View of system information.
-* Web GUI.
+* Web GUI from anywhere in the World.
 * Works behind NAT, firewalls.
 * Network independent, automatic network connection recovery.
+* For environment reading redundancy/reliability sensors are duplicated from different vendors.
+* For flexibility misting has water valve and electrical outlet.
+* User can backup data/settings.
+* User can change login password.
+* Automated firmware update.
 
 # Screenshots
 [Panem et circenses](https://github.com/igrowing/Orchids/wiki/Screenshots)
