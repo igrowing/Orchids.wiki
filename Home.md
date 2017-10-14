@@ -46,5 +46,4 @@ OrchidCare has 2 goals:
 [Show me](https://github.com/igrowing/Orchids/wiki/Technical-specifications)
 
 # Approved infrastructure parts
-No wonder, perfect Hi-Tech automation can't beat poor infrastructure. Orchid farm electrical and watering systems must be arranged properly.
-TBD.
+No wonder, perfect Hi-Tech automation can't beat poor infrastructure. Orchid farm electrical and watering systems [must be arranged properly](https://github.com/igrowing/Orchids/wiki/Approved-infrastructure-parts).
