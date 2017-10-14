@@ -31,7 +31,6 @@ OrchidCare has 2 goals:
 * User can backup data/settings.
 * User can change login password.
 * Automated firmware update.
-* Data backup option.
 * Data download option as a table.
 
 # Screenshots
