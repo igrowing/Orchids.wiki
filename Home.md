@@ -9,6 +9,10 @@ Mainly, the OrchidCare works as:
 1. Decides what and when should be corrected/improved.
 1. Applies the decision in action (actuator control).
 
+OrchidCare has 2 goals:
+1. Take care for optimal orchid grow in your particular conditions. This is done automatically, of course.
+1. Educate orchid owner to grow orchids, to have yearly blossom.
+
 # Features
 * Automatic "the best growing conditions" control.
 * Manual activation or deactivation of actuators.
@@ -38,3 +42,7 @@ Mainly, the OrchidCare works as:
 
 # Technical specifications
 [Show me](https://github.com/igrowing/Orchids/wiki/Technical-specifications)
+
+# Approved infrastructure parts
+No wonder, perfect Hi-Tech automation can't beat poor infrastructure. Orchid farm electrical and watering systems must be arranged properly.
+TBD.
